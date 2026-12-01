@@ -1,0 +1,22 @@
+venv/
+test_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+bots.db
+bots.db-wal
+bots.db-shm
+bots.db-journal
+.DS_Store
+*.log
+logs/
+.idea/
+.vscode/
+
+# Исключаем тяжелые бинарники и файлы моделей (>100 МБ для GitHub)
+llm/
+*.gguf
+*.zip
+*.tar.gz
